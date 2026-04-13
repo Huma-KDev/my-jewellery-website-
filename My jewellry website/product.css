@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    margin: auto;
+}
+
+
+
+.sub-container {
+    background: #70675f;
+    background: linear-gradient(90deg, rgba(112, 103, 95, 1) 0%, rgba(236, 230, 216, 1) 50%, rgba(112, 103, 95, 1) 100%);
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    box-shadow: 2px 2px 10px 2px rgb(83, 81, 81);
+    
+}
+
+header{
+    position: sticky;
+    top: 0px;
+}
+
+
+.logo img {
+    width: 190px;
+    height: 80px;
+
+}
+
+h1{
+    padding: 25px 40px;
+    font-size: 40px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(99, 98, 98, 0.7);
+
+}
+
+.links ul li a {
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    text-shadow: 2px 2px 4px rgba(99, 98, 98, 0.7);
+
+}
+
+.links ul li {
+    display: inline-flex;
+    margin-right: 20px;
+}
+
+.but1 {
+    padding: 9px;
+    width: 130px;
+    font-size: 25px;
+    background-color: rgb(67, 63, 55);
+    border: 1px solid rgb(1, 0, 1);
+    border-radius: 30px;
+    color: rgb(229, 229, 229);
+    text-align: center;
+    
+}
+
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin: auto;
+    gap: 25px;
+    margin-bottom: 160px;
+}
+
+.card {
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    line-height: 5px;
+    background: #70675f;
+    background: linear-gradient(90deg, rgba(112, 103, 95, 1) 0%, rgba(236, 230, 216, 1) 50%, rgba(112, 103, 95, 1) 100%);
+    box-shadow: 2px 2px 10px 2px rgb(83, 81, 81);   
+    margin: 5px 3px;
+
+}
+
+.card img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px 2px rgb(83, 81, 81);
+    cursor: pointer;
+
+}
+
+.card .heading {
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.card .price ins {
+    font-size: 30px;
+    color: rgb(5, 0, 0);
+    text-decoration: none;
+}
+
+.card .price del {
+    font-size: 20px;
+    color: rgb(131, 97, 97);
+
+}
+
+.card button {
+    background-color: rgb(67, 63, 55);
+    border-radius: 25px;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    width: 100%;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 2px 2px 10px 2px rgb(83, 81, 81);
+}
+
+button:hover {
+    background-color: rgb(109, 109, 109);
+}
+
+
+body{
+    background-image: url(./assets/g2\ background.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+}
+footer{
+    background-color: rgb(0, 0, 0);
+    margin: auto;
+    display: flex;  
+    padding: 100px 100px;
+    list-style-type: none;
+    font-size: 20px;
+    line-height: 50px;
+
+}
+
+.f1 ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.f1 ul li {
+    list-style-type: none ;
+
+}
+
+.nav-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;  
+    align-items: center;
+
+
+}
+
+.bar{
+    height: 50px;
+    width: 45px;
+}
+
+
+@media (min-width:718px){
+    .bar{
+        display: none;
+    }
+}
+
+
+@media (max-width:718px){
+    .bar{
+        display: block;
+    }
+    .links{
+        display: none;
+    }
+    .but1{
+        margin-right: 100px;
+    }
+}
+
+@media (max-width:465px){
+    .but1{
+        display: none;
+    }
+}
+
+
+
